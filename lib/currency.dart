@@ -175,7 +175,7 @@ class CurrencyPage extends StatelessWidget {
                     ],
                   ),
                 ),
-                Container(width: 400,color: Colors.white,child: Center(child: Text("مساحة إعلانية",
+                Container(width: 400,color: Colors.white,child: Center(child: Text("مساحة إعلانية rrrrr",
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
 
           )),)
